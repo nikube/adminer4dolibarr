@@ -1,5 +1,10 @@
 # CHANGELOG MODULE ADMINER4DOLIBARR FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
 
+## 1.1
+
+- Upgraded bundled Adminer from 6.3.1 to 6.3.2 (bug-fix release): boolean fields can be unchecked again in the editor, NULL no longer stored in inserted/imported geometries (MySQL), SRID of geometry columns displayed, editable and kept by Alter table (MySQL/MariaDB), PostgreSQL search on uuid/network columns and export of partitions fixed, the whole query can be copied from long SQL command messages. No wrapper change needed.
+- `dmm.json`: compatibility declared for the 1.x versions.
+
 ## 1.0
 
 - Upgraded bundled Adminer from 6.2.0 to 6.3.1. Security release: SQL injection through geometry column names (MySQL/MariaDB), HTML injection in the select page (GHSA-qjv8-pw8g-jw65, FULLTEXT index names), SQLite `file:` URIs (GHSA-5xfm-7vgj-3f39), passwords of created/altered users no longer stored in the SQL history. Also: search tables, schemas, privileges, variables... with Ctrl+K, HTTP 303 after POST, Adminer now requires PHP 5.4+.
